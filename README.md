@@ -2,7 +2,7 @@
 
 A production-ready end-to-end data engineering pipeline that ingests YouTube trending data, processes it through a Bronze → Silver → Gold medallion architecture, and serves analytics via Azure Synapse and Power BI.
 
-![Architecture](https://i.imgur.com/placeholder.png)
+![alt text](architecture.png)
 
 ---
 
